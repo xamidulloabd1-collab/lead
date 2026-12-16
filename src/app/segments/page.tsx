@@ -67,9 +67,9 @@ export default function SegmentsPage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-7xl p-6">
+      <main className="mx-auto max-w-7xl p-3 sm:p-6">
         <div className="mb-6 flex items-center justify-between">
-          <div><h1 className="text-2xl font-heading font-bold">Segmentlar</h1><p className="text-sm text-text-secondary mt-1">Dinamik guruhlash</p></div>
+          <div><h1 className="text-xl sm:text-2xl font-heading font-bold">Segmentlar</h1><p className="text-sm text-text-secondary mt-1">Dinamik guruhlash</p></div>
           <Button onClick={() => setShowNew(true)}><Plus className="h-4 w-4" /> Yangi segment</Button>
         </div>
 

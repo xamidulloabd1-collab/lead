@@ -59,10 +59,10 @@ export default function CapturePage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-7xl p-6">
+      <main className="mx-auto max-w-7xl p-3 sm:p-6">
         <div className="mb-6 flex items-center justify-between">
           <div>
-            <h1 className="text-2xl font-heading font-bold">Capture Studio</h1>
+            <h1 className="text-xl sm:text-2xl font-heading font-bold">Capture Studio</h1>
             <p className="text-sm text-text-secondary mt-1">Lead capture formalar va landing sahifalar</p>
           </div>
           <Button onClick={createForm}><Plus className="h-4 w-4" /> Yangi forma</Button>

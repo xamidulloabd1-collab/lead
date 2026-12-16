@@ -196,8 +196,8 @@ export default function SettingsPage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-4xl p-6 space-y-6">
-        <h1 className="text-2xl font-heading font-bold">Sozlamalar</h1>
+      <main className="mx-auto max-w-4xl p-3 sm:p-6 space-y-6">
+        <h1 className="text-xl sm:text-2xl font-heading font-bold">Sozlamalar</h1>
 
         <Card>
           <CardHeader><CardTitle>Biznes profili</CardTitle></CardHeader>

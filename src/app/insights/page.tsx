@@ -75,13 +75,13 @@ export default function InsightsPage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-7xl p-6">
+      <main className="mx-auto max-w-7xl p-3 sm:p-6">
         <div className="mb-6">
-          <h1 className="text-2xl font-heading font-bold">Conversion Intelligence</h1>
+          <h1 className="text-xl sm:text-2xl font-heading font-bold">Conversion Intelligence</h1>
           <p className="text-sm text-text-secondary mt-1">Real local data analytics</p>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-3 lg:grid-cols-6 mb-6">
+        <div className="grid gap-3 sm:gap-4 grid-cols-2 md:grid-cols-3 lg:grid-cols-6 mb-6">
           {KPI.map((k, i) => (
             <Card key={i}>
               <div className="text-xs text-text-secondary mb-1">{k.label}</div>

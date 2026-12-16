@@ -42,8 +42,8 @@ export default function TasksPage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-4xl p-6">
-        <h1 className="text-2xl font-heading font-bold mb-6">Vazifalar</h1>
+      <main className="mx-auto max-w-4xl p-3 sm:p-6">
+        <h1 className="text-xl sm:text-2xl font-heading font-bold mb-6">Vazifalar</h1>
         <Card className="mb-6">
           <div className="flex gap-2">
             <Input placeholder="Yangi vazifa..." value={title} onChange={e => setTitle(e.target.value)} onKeyDown={e => e.key === 'Enter' && createTask()} />

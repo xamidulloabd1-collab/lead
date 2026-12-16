@@ -23,9 +23,9 @@ export default function BotStudioPage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-4xl p-6 space-y-6">
+      <main className="mx-auto max-w-4xl p-3 sm:p-6 space-y-6">
         <div className="flex items-center justify-between">
-          <h1 className="text-2xl font-heading font-bold">Bot Studio — Lumo</h1>
+          <h1 className="text-xl sm:text-2xl font-heading font-bold">Bot Studio — Lumo</h1>
           <Button asChild><Link href="/bot-simulator">Simulyatorni ochish →</Link></Button>
         </div>
 

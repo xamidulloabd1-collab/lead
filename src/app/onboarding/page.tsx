@@ -86,7 +86,7 @@ export default function OnboardingPage() {
       <Card className="w-full max-w-lg">
         <div className="mb-6">
           <img src="/logos/leadbot-logo.svg" alt="LeadBot" className="h-8 mb-4" />
-          <h1 className="text-2xl font-heading font-bold">LeadBot'ga xush kelibsiz</h1>
+          <h1 className="text-xl sm:text-2xl font-heading font-bold">LeadBot'ga xush kelibsiz</h1>
           <p className="text-sm text-text-secondary mt-1">Bir necha qadamda sozlash</p>
         </div>
 

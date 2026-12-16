@@ -48,7 +48,7 @@ export default function LeadDetailPage() {
     return (
       <>
         <CommandBar />
-        <main className="mx-auto max-w-7xl p-6">
+        <main className="mx-auto max-w-7xl p-3 sm:p-6">
           <div className="text-center py-20 text-text-secondary">Lead topilmadi</div>
         </main>
       </>
@@ -134,7 +134,7 @@ export default function LeadDetailPage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-7xl p-6">
+      <main className="mx-auto max-w-7xl p-3 sm:p-6">
         <div className="mb-4 flex items-center gap-3">
           <Button variant="ghost" size="sm" onClick={() => router.push('/leads')}>
             <ArrowLeft className="h-4 w-4" /> Orqaga
@@ -146,7 +146,7 @@ export default function LeadDetailPage() {
             <Card>
               <div className="flex items-start justify-between">
                 <div>
-                  <h1 className="text-2xl font-heading font-bold">{lead.displayName}</h1>
+                  <h1 className="text-xl sm:text-xl sm:text-2xl font-heading font-bold">{lead.displayName}</h1>
                   <div className="mt-1 text-sm text-text-secondary">{lead.company || '-'}</div>
                 </div>
                 <Button variant="ghost" size="sm" onClick={deleteLead}>

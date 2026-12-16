@@ -57,10 +57,10 @@ export default function FunnelsPage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-7xl p-6">
+      <main className="mx-auto max-w-7xl p-3 sm:p-6">
         <div className="mb-6 flex items-center justify-between">
           <div>
-            <h1 className="text-2xl font-heading font-bold">Funnel Studio</h1>
+            <h1 className="text-xl sm:text-2xl font-heading font-bold">Funnel Studio</h1>
             <p className="text-sm text-text-secondary mt-1">Vizual marketing voronkalar</p>
           </div>
           <Button onClick={createFunnel}>

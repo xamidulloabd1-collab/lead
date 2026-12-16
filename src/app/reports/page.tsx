@@ -72,8 +72,8 @@ export default function ReportsPage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-4xl p-6 space-y-6">
-        <h1 className="text-2xl font-heading font-bold">Hisobotlar</h1>
+      <main className="mx-auto max-w-4xl p-3 sm:p-6 space-y-6">
+        <h1 className="text-xl sm:text-2xl font-heading font-bold">Hisobotlar</h1>
         <div className="grid gap-4 md:grid-cols-4">
           <Card><div className="text-xs text-text-secondary">Lead'lar</div><div className="text-2xl font-mono-metric">{stats.leads}</div></Card>
           <Card><div className="text-xs text-text-secondary">Yopilgan</div><div className="text-2xl font-mono-metric">{stats.won}</div></Card>

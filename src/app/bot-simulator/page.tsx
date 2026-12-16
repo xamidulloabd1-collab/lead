@@ -72,7 +72,7 @@ export default function BotSimulatorPage() {
   return (
     <>
       <CommandBar />
-      <main className="mx-auto max-w-3xl p-6">
+      <main className="mx-auto max-w-3xl p-3 sm:p-6">
         <div className="mb-4 flex items-center gap-3">
           <img src="/logos/lumo-avatar.svg" alt="Lumo" className="h-12 w-12" />
           <div>
